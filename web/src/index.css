@@ -1,0 +1,121 @@
+/* Copyright (C) 2026 MakerKlaus <MakerKlausDev@proton.me>
+   SPDX-License-Identifier: GPL-3.0-or-later */
+@import "tailwindcss";
+
+@theme {
+  --color-ink-950: #0b0b0e;
+  --color-ink-900: #101014;
+  --color-ink-850: #141419;
+  --color-ink-800: #18181e;
+  --color-ink-700: #202028;
+  --color-ink-600: #2a2a34;
+  --color-ink-500: #3a3a46;
+  --color-ink-400: #5a5a68;
+  --color-ink-300: #8c8c99;
+  --color-ink-200: #b9b9c4;
+  --color-ink-100: #e4e4ea;
+  /* text needs more contrast than borders and backgrounds of the same step */
+  --text-color-ink-500: #787886;
+  --text-color-ink-400: #90909d;
+  --text-color-ink-300: #a9a9b5;
+  --color-gold-200: #f8e3b0;
+  --color-gold-300: #f2d38a;
+  --color-gold-400: #e9c46a;
+  --color-gold-500: #d9b26a;
+  --color-gold-600: #b8924a;
+  --color-gold-700: #8a6c36;
+  --color-gold-900: #3a2f1a;
+  --font-sans: "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "Cascadia Mono", Consolas, ui-monospace, monospace;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--color-ink-950);
+  color: var(--color-ink-100);
+  font-family: var(--font-sans);
+  font-size: 13px;
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+  user-select: none;
+}
+
+input,
+textarea {
+  user-select: text;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--color-gold-500) 40%, transparent);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-ink-600) transparent;
+}
+
+.checker {
+  background-color: #2b2b31;
+  background-image:
+    linear-gradient(45deg, #222227 25%, transparent 25%),
+    linear-gradient(-45deg, #222227 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #222227 75%),
+    linear-gradient(-45deg, transparent 75%, #222227 75%);
+  background-size: 16px 16px;
+  background-position: 0 0, 0 8px, 8px -8px, -8px 0;
+}
+
+.checker-light {
+  background-color: #f2f2f2;
+  background-image:
+    linear-gradient(45deg, #d9d9d9 25%, transparent 25%),
+    linear-gradient(-45deg, #d9d9d9 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #d9d9d9 75%),
+    linear-gradient(-45deg, transparent 75%, #d9d9d9 75%);
+  background-size: 16px 16px;
+  background-position: 0 0, 0 8px, 8px -8px, -8px 0;
+}
+
+.pixelated {
+  image-rendering: pixelated;
+}
+
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: none; }
+}
+
+.anim-in {
+  animation: fade-in 140ms ease-out;
+}
+
+@keyframes tip-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.anim-tip {
+  animation: tip-in 90ms ease-out;
+}
+
+/* the list of a section, folded from the tab bar (Ctrl+B) */
+[data-fold] .side-list {
+  display: none;
+}
+
+.tab-strip {
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .anim-in,
+  .anim-tip {
+    animation: none;
+  }
+}

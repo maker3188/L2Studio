@@ -1,0 +1,29 @@
+{
+  "name": "l2studio-web",
+  "private": true,
+  "version": "0.10.0",
+  "description": "Interface of L2 Studio",
+  "author": "MakerKlaus <MakerKlausDev@proton.me>",
+  "license": "GPL-3.0-or-later",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "node scripts/i18n-check.mjs && node scripts/hints-check.mjs && node scripts/nav-test.mjs && tsc -b && vite build",
+    "test": "node scripts/nav-test.mjs",
+    "typecheck": "tsc -b"
+  },
+  "dependencies": {
+    "lucide-react": "^1.89.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^18.3.32",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react": "^6.3.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
+  }
+}

@@ -1,0 +1,44 @@
+L2 Studio
+Copyright (C) 2026 MakerKlaus <MakerKlausDev@proton.me>
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License as published by the Free Software
+Foundation, either version 3 of the License, or (at your option) any later
+version.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY
+WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+PARTICULAR PURPOSE. See the GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License along with
+this program (file LICENSE). If not, see <https://www.gnu.org/licenses/>.
+
+The copyright above covers the studio itself: backend, web, dat-bridge/src,
+installer, build scripts, translations and documentation. It does not cover the
+parts below. They belong to their authors and keep their own licenses.
+
+THIRD-PARTY PARTS
+
+  L2ClientDat         L2J Mobius                       GPL-3.0-or-later
+                      https://github.com/MobiusDevelopment/L2ClientDat
+                      MODIFIED for L2 Studio in December 2026:
+                      xml/DescriptorWriter.java.
+                      The changes are in dat-bridge/l2clientdat-fixes.patch and
+                      are marked "L2 Studio patch" in the source.
+    BlowfishEngine    The Legion Of The Bouncy Castle  MIT (text in the file)
+  l2io 2.2.5          acmi                             MIT
+  l2tool              acmi                             MIT
+  jsquish 1.0         port of libsquish                MIT
+  React, React DOM    Facebook, Inc. and affiliates    MIT
+  lucide-react        Lucide Icons, Feather            ISC and MIT
+  Tailwind CSS        Tailwind Labs, Inc.              MIT
+  OpenJDK 27          Eclipse Adoptium build           GPL-2.0 with the
+                      (only in the ready program)      Classpath Exception
+
+License texts: the LICENSES folder; for Java, runtime/legal. Details:
+docs/en/08-third-party.md.
+
+TRADEMARKS
+
+Lineage II is a trademark of its owner. L2 Studio is an independent tool. It is
+not connected with or approved by the owner and contains no game files.

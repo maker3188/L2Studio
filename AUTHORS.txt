@@ -1,0 +1,6 @@
+L2 Studio
+
+Author and copyright holder:
+  MakerKlaus <MakerKlausDev@proton.me>
+
+Authors of the third-party parts are listed in NOTICE.txt.

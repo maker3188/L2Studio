@@ -1,0 +1,105 @@
+L2 Studio {VERSION}
+Copyright (C) 2026 MakerKlaus <MakerKlausDev@proton.me>
+License / Licença / Лицензия: GPL-3.0-or-later (LICENSE, NOTICE.txt)
+
+English ........ below
+Português ...... mais abaixo
+Русский ........ в конце файла
+
+
+=== ENGLISH ===
+
+Installation (recommended):
+1. Unpack the archive into any temporary folder.
+2. Run Install.bat. It asks for a folder (by default
+   %LOCALAPPDATA%\L2Studio), copies the studio with its own Java and .dat
+   engine, checks that everything starts, creates shortcuts on the desktop and
+   in the Start menu, and adds the studio to Windows "Apps".
+3. On the first start "Settings" opens: press "Find automatically", check the
+   server and client folders, press "Save".
+   After that the unpacked folder can be deleted.
+
+Language: the studio starts in the language of Windows (English, Portuguese or
+Russian). Change it at the bottom of the studio window.
+
+Uninstall: Uninstall.bat in the installation folder, "Uninstall L2 Studio" in
+the Start menu, or Windows "Apps". It removes only the studio, its shortcuts
+and its entry in "Apps". It asks whether to keep or delete the studio data
+(journal of changes, file backups, database copies, projects). The server, the
+game client, MariaDB and the game database are never touched.
+
+Without installing: run L2Studio.bat from the unpacked folder (Java is in the
+runtime folder).
+
+Requirements: Windows 10/11 x64, Google Chrome or Microsoft Edge, 4 GB of
+memory (8+ GB if the game server runs on the same PC), an L2J Mobius CT2.6
+High Five server and a High Five client. MariaDB is needed for "Server",
+"Database" and the sandbox. The server, the client and MariaDB are not
+included.
+
+Details: docs\L2Studio-docs-en.html (open in a browser).
+
+
+=== PORTUGUÊS (BRASIL) ===
+
+Instalação (recomendado):
+1. Extraia o arquivo em qualquer pasta temporária.
+2. Execute o Install.bat. Ele pergunta a pasta (por padrão
+   %LOCALAPPDATA%\L2Studio), copia o estúdio com o próprio Java e o motor de
+   .dat, verifica se tudo inicia, cria atalhos na área de trabalho e no menu
+   Iniciar e registra o estúdio em "Aplicativos" do Windows.
+3. Na primeira execução abrem as "Configurações": clique em "Encontrar
+   automaticamente", confira as pastas do servidor e do cliente e clique em
+   "Salvar". Depois disso a pasta extraída pode ser apagada.
+
+Idioma: o estúdio inicia no idioma do Windows (inglês, português ou russo).
+Para trocar, use a lista na parte de baixo da janela do estúdio.
+
+Desinstalação: Uninstall.bat na pasta de instalação, "Desinstalar L2 Studio"
+no menu Iniciar ou "Aplicativos" do Windows. São removidos apenas o estúdio,
+seus atalhos e o registro em "Aplicativos". Ele pergunta se os dados do
+estúdio (histórico, backups de arquivos, cópias do banco, projetos) devem ser
+mantidos ou apagados. O servidor, o cliente do jogo, o MariaDB e o banco do
+jogo nunca são tocados.
+
+Sem instalar: execute o L2Studio.bat direto da pasta extraída (o Java está na
+pasta runtime).
+
+Requisitos: Windows 10/11 x64, Google Chrome ou Microsoft Edge, 4 GB de
+memória (8+ GB se o game server roda no mesmo PC), servidor L2J Mobius CT2.6
+High Five e cliente High Five. O MariaDB é necessário para "Servidor", "Banco
+de dados" e o sandbox. Servidor, cliente e MariaDB não estão incluídos.
+
+Detalhes: docs\L2Studio-docs-pt-BR.html (abra no navegador).
+
+
+=== РУССКИЙ ===
+
+Установка (рекомендуется):
+1. Распакуйте архив в любую временную папку.
+2. Запустите Install.bat. Он спросит папку (по умолчанию
+   %LOCALAPPDATA%\L2Studio), скопирует студию вместе с Java и движком для
+   .dat, проверит, что всё запускается, создаст ярлыки на рабочем столе и в
+   меню «Пуск» и добавит студию в «Приложения» Windows.
+3. При первом запуске откроются «Настройки»: «Найти автоматически»,
+   проверьте папки сервера и клиента, «Сохранить».
+   Потом папку с архивом можно удалить.
+
+Язык: студия запускается на языке Windows (русский, английский или
+португальский). Поменять его можно внизу окна студии.
+
+Удаление: Uninstall.bat в папке установки, ярлык «Удалить L2 Studio» в меню
+«Пуск» или «Приложения» Windows. Он удаляет только студию, её ярлыки и
+запись в «Приложениях». Данные студии (журнал правок, бэкапы, копии базы,
+проекты) он спрашивает: оставить или удалить. Сервер, клиент игры, MariaDB
+и база игры не трогаются никогда.
+
+Без установки: запустите L2Studio.bat прямо из распакованной папки
+(Java лежит в папке runtime).
+
+Нужно: Windows 10/11 x64, Google Chrome или Microsoft Edge, 4 ГБ памяти
+(8+ ГБ, если на том же ПК работает гейм-сервер), сервер L2J Mobius CT2.6
+High Five и клиент High Five. MariaDB — для разделов «Сервер», «База» и
+песочницы. Сервер, клиент и MariaDB в студию не входят.
+
+Подробно: docs\L2Studio-docs-ru.html (откройте в браузере).

@@ -1,0 +1,21 @@
+# build output
+backend/out/
+backend/out-test/
+backend/studio.jar
+backend/manifest.txt
+web/node_modules/
+web/dist/
+# runtime state (config, journal, backups, caches) — not source
+/data/
+/cache/
+web/tsconfig.tsbuildinfo
+# dat-bridge build output
+dat-bridge/out/
+dat-bridge/dat-bridge.jar
+/release/
+
+# JDK and the DAT engine: see BUILDING.md
+/tools/
+
+# build output of the DAT engine
+third-party/build/
